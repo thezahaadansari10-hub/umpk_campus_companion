@@ -3,6 +3,7 @@
 * **Student Name:** Muhammad Zahad Ansari
 * **Roll No:** 2K24/IT/28
 * **Course:** ITE-625 Mobile Application Development (Lab)
+* **Instructor:** Prof. Uzair Anees
 * **University:** The University of Mirpurkhas (UMPK)
 * **GitHub:** [@thezahaadansari10-hub](https://github.com/thezahaadansari10-hub)
 A Flutter (Material 3, null-safe) student app: registration with validation,
