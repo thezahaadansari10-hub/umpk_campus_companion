@@ -1,0 +1,61 @@
+ANDROID: changes to  android/app/build.gradle.kts
+=================================================
+Run  `flutter create --project-name umpk_campus_companion --platforms=android,ios .`
+first (see README.md). That creates this file. Then make these changes.
+(If your file is build.gradle - Groovy - use the Groovy form from the
+flutter_local_notifications README for the same settings.)
+
+1) Very first line of the file (above "plugins {"):
+
+    import java.util.Properties
+
+2) Just below the "plugins { ... }" block, add:
+
+    // Reads the private Google Maps key from android/local.properties.
+    val localProperties = Properties().apply {
+        val file = rootProject.file("local.properties")
+        if (file.exists()) file.inputStream().use { load(it) }
+    }
+
+3) Inside  android { ... }  make sure these exist (keep the other lines
+   Flutter generated, such as namespace and ndkVersion):
+
+    android {
+        compileSdk = 36          // must be 35 or higher (flutter.compileSdkVersion is fine if >= 35)
+
+        compileOptions {
+            isCoreLibraryDesugaringEnabled = true          // ADD
+            sourceCompatibility = JavaVersion.VERSION_17   // CHANGE (was 11)
+            targetCompatibility = JavaVersion.VERSION_17   // CHANGE (was 11)
+        }
+
+        // If your file has a  kotlinOptions { jvmTarget = ... }  block, set it to 17:
+        kotlinOptions {
+            jvmTarget = JavaVersion.VERSION_17.toString()
+        }
+        // (Newer templates use  kotlin { compilerOptions { jvmTarget.set(JvmTarget.JVM_17) } }
+        //  instead. Use whichever form your file already has, with 17.)
+
+        defaultConfig {
+            minSdk = 24                       // Google Maps needs 24 or higher
+            multiDexEnabled = true            // ADD
+            // Fills ${mapsApiKey} in AndroidManifest.xml (the key is never in a source file).
+            manifestPlaceholders["mapsApiKey"] = localProperties.getProperty("MAPS_API_KEY") ?: ""
+        }
+    }
+
+4) At the bottom of the file add (or extend) the dependencies block:
+
+    dependencies {
+        coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
+    }
+
+5) Check android/settings.gradle.kts has Android Gradle Plugin 8.11.1 or newer:
+
+    id("com.android.application") version "8.11.1" apply false
+
+   If Gradle complains, set distributionUrl in
+   android/gradle/wrapper/gradle-wrapper.properties to Gradle 8.13 or newer.
+
+6) Add your key (see android/local.properties.example):
+   open android/local.properties and add the line  MAPS_API_KEY=your-key

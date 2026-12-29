@@ -1,0 +1,36 @@
+name: umpk_campus_companion
+description: "UMPK Campus Companion - a student app for campus life (Flutter, Material 3)."
+# The app is not published to pub.dev.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  # Needs a recent Flutter (RadioGroup needs 3.32+, flutter_local_notifications
+  # needs a newer one still). If `flutter pub get` complains about the SDK
+  # version, run `flutter upgrade`.
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Saves small values on the phone (SharedPreferencesAsync needs 2.3.0+).
+  shared_preferences: ^2.3.0
+  # Opens the Phone, Messages, Email and browser apps.
+  url_launcher: ^6.3.0
+  # Shows and schedules notifications.
+  flutter_local_notifications: ^22.3.3
+  # The two packages below let the reminder use the phone's time zone.
+  timezone: 0.11.2
+  flutter_timezone: ^5.0.0
+  # The Google map and the phone's GPS.
+  google_maps_flutter: ^2.14.0
+  geolocator: ^13.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

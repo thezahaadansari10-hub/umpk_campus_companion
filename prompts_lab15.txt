@@ -1,0 +1,180 @@
+==============================================================
+PROMPTS LOG - LAB 15
+Project: umpk_campus_companion (UMPK Campus Companion)
+==============================================================
+Student name  : ______________________________
+Roll number   : ______________________________
+Date          : ______________________________
+Lab topic     : Live location: tracking, arrival alert, favourites and speed
+                (change this line to match your lab sheet)
+
+HOW TO USE THIS FILE
+- Copy every prompt you gave to the AI assistant EXACTLY as you typed it.
+- Write what the AI gave you, what you changed yourself, and what you learned.
+- Be honest: it is fine if a prompt needed fixing. That is part of learning.
+- Keep the answers short and in your own words.
+
+SUGGESTED PROMPTS TO RECORD (delete or edit to match what you really did)
+  1. Live tracking in LocationService (stream, distanceFilter, stop when not needed)
+  2. Follow me, line to a place, 300 m campus circle, Show all places
+  3. Favourite places saved with StorageService (and Clear favourites)
+  4. Arrival alert at 50 m and 'Walk there' directions
+  5. Battery tip and privacy decisions
+  6. Speed in km/h and testing live tracking on a real phone
+
+--------------------------------------------------------------
+PROMPT 1
+--------------------------------------------------------------
+Goal of this prompt:
+  
+
+Prompt (paste exactly):
+  
+
+AI tool and model used:
+  
+
+What the AI produced (2-3 lines):
+  
+
+What I changed or fixed myself:
+  
+
+Did it pass "flutter analyze" and work on a real phone? (yes / no / partly)
+  
+
+What I learned:
+  
+
+--------------------------------------------------------------
+PROMPT 2
+--------------------------------------------------------------
+Goal of this prompt:
+  
+
+Prompt (paste exactly):
+  
+
+AI tool and model used:
+  
+
+What the AI produced (2-3 lines):
+  
+
+What I changed or fixed myself:
+  
+
+Did it pass "flutter analyze" and work on a real phone? (yes / no / partly)
+  
+
+What I learned:
+  
+
+--------------------------------------------------------------
+PROMPT 3
+--------------------------------------------------------------
+Goal of this prompt:
+  
+
+Prompt (paste exactly):
+  
+
+AI tool and model used:
+  
+
+What the AI produced (2-3 lines):
+  
+
+What I changed or fixed myself:
+  
+
+Did it pass "flutter analyze" and work on a real phone? (yes / no / partly)
+  
+
+What I learned:
+  
+
+--------------------------------------------------------------
+PROMPT 4
+--------------------------------------------------------------
+Goal of this prompt:
+  
+
+Prompt (paste exactly):
+  
+
+AI tool and model used:
+  
+
+What the AI produced (2-3 lines):
+  
+
+What I changed or fixed myself:
+  
+
+Did it pass "flutter analyze" and work on a real phone? (yes / no / partly)
+  
+
+What I learned:
+  
+
+--------------------------------------------------------------
+PROMPT 5
+--------------------------------------------------------------
+Goal of this prompt:
+  
+
+Prompt (paste exactly):
+  
+
+AI tool and model used:
+  
+
+What the AI produced (2-3 lines):
+  
+
+What I changed or fixed myself:
+  
+
+Did it pass "flutter analyze" and work on a real phone? (yes / no / partly)
+  
+
+What I learned:
+  
+
+--------------------------------------------------------------
+PROMPT 6
+--------------------------------------------------------------
+Goal of this prompt:
+  
+
+Prompt (paste exactly):
+  
+
+AI tool and model used:
+  
+
+What the AI produced (2-3 lines):
+  
+
+What I changed or fixed myself:
+  
+
+Did it pass "flutter analyze" and work on a real phone? (yes / no / partly)
+  
+
+What I learned:
+  
+
+==============================================================
+FINAL REFLECTION (5-6 lines)
+==============================================================
+What was the hardest part of this lab?
+  
+
+What would I do differently next time?
+  
+
+Files I understand well enough to explain to my teacher:
+  
+

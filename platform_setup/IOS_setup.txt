@@ -1,0 +1,48 @@
+IOS: changes (only needed if you build for iPhone)
+==================================================
+Run  `flutter create --project-name umpk_campus_companion --platforms=android,ios .`
+first (see README.md). Then:
+
+1) ios/Podfile  -  set the minimum iOS version (Google Maps needs 15):
+
+    platform :ios, '15.0'
+
+   Also set Minimum Deployments to 15.0 for the Runner target in Xcode.
+
+2) Create ios/Flutter/Secrets.xcconfig  (copy Secrets.xcconfig.example and put
+   your key in it). It is ignored by git.
+
+3) Add this line at the END of BOTH  ios/Flutter/Debug.xcconfig  and
+   ios/Flutter/Release.xcconfig  ("?" means: do not fail if the file is missing):
+
+    #include? "Secrets.xcconfig"
+
+4) ios/Runner/Info.plist  -  inside the top-level <dict> add:
+
+    <key>GoogleMapsApiKey</key>
+    <string>$(GOOGLE_MAPS_API_KEY)</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>UMPK Campus Companion uses your location to show where you are on the campus map and how far places are from you.</string>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>tel</string>
+        <string>sms</string>
+        <string>mailto</string>
+    </array>
+
+5) ios/Runner/AppDelegate.swift
+   a) Add at the top:   import GoogleMaps
+   b) At the START of  application(_:didFinishLaunchingWithOptions:)
+      (or of didInitializeImplicitFlutterEngine if your template uses it),
+      before GeneratedPluginRegistrant.register(with: self), add:
+
+      // Google Maps key from Info.plist (filled from Secrets.xcconfig, never in source code).
+      if let key = Bundle.main.object(forInfoDictionaryKey: "GoogleMapsApiKey") as? String,
+         !key.isEmpty {
+        GMSServices.provideAPIKey(key)
+      }
+
+      // Notifications: lets them show while the app is open.
+      UNUserNotificationCenter.current().delegate = self as? UNUserNotificationCenterDelegate
+
+6) Restrict your key in Google Cloud Console to your iOS bundle ID.

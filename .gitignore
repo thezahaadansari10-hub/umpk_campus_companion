@@ -1,0 +1,46 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter / Dart / Pub
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Symbolication
+app.*.symbols
+app.*.map.json
+
+# Android build output
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ---- SECRETS: never commit these ----
+# Android: holds MAPS_API_KEY (your Google Maps key)
+android/local.properties
+**/android/local.properties
+# iOS: holds GOOGLE_MAPS_API_KEY
+ios/Flutter/Secrets.xcconfig
+# Release signing
+key.properties
+*.jks
+*.keystore

@@ -1,0 +1,11 @@
+# HOW TO USE THIS FILE
+# 1. Open (or create) the file  android/local.properties  in your project.
+#    It is already ignored by git, so the key never leaves your computer.
+#    Flutter writes other lines into it (flutter.sdk=...). Keep them.
+# 2. Add ONE extra line at the end:
+#
+MAPS_API_KEY=PUT_YOUR_GOOGLE_MAPS_KEY_HERE
+#
+# 3. Replace PUT_YOUR_GOOGLE_MAPS_KEY_HERE with your own key from
+#    https://console.cloud.google.com  (turn on "Maps SDK for Android").
+# Never paste your real key into any .dart file, any chat or this example file.

@@ -1,0 +1,11 @@
+# The standard Flutter lint rules (the same ones `flutter create` adds).
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Add or remove rules here if your teacher asks for stricter checks.
