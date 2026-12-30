@@ -1,7 +1,9 @@
 # UMPK Campus Companion
 
-* **Student Name:** Muhammad Zahad Ansari
-* **Roll No:** 2K24/IT/28
+# Group Members
+* **Muhammad Zahad Ansari** — `2K24/IT/28`
+* **Hamaz** — `2K24/IT/13`
+* **Jawad** — `2K24/IT/17`
 * **Course:** ITE-625 Mobile Application Development (Lab)
 * **Instructor:** Prof. Uzair Anees
 * **University:** The University of Mirpurkhas (UMPK)
